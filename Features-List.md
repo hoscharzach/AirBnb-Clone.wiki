@@ -1,4 +1,3 @@
-Spots Full CRUD
-Reviews Full CRUD
+Spots Full CRUD, Reviews Full CRUD
 
 
