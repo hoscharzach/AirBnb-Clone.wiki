@@ -1,4 +1,4 @@
-`state: {
+state: {
   session: {
     user: {
       id,
@@ -54,4 +54,4 @@
       ...reviews
     ]
   }
-}`
+}
