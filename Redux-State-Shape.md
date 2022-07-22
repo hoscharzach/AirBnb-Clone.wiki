@@ -1,3 +1,4 @@
+```json
 state: {
   session: {
     user: {
@@ -55,3 +56,4 @@ state: {
     ]
   }
 }
+```
