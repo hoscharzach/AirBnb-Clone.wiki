@@ -23,12 +23,9 @@ state: {
         previewImage,
         ownerId,
         createdAt,
-        updatedAt
+        updatedAt,
       }
     },
-      allSpots: [
-        ...spots
-      ]
   },
   reviews: {
     normalizedReviews: {
@@ -41,9 +38,6 @@ state: {
         images,
         createdAt,
         updatedAt,
-        images: [
-          imageUrl
-        ],
         user: {
           id,
           firstName,
@@ -51,9 +45,6 @@ state: {
         }
       }
     },
-    allReviews: [
-      ...reviews
-    ]
   }
 }
 ```
