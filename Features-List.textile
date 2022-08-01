@@ -1,8 +1,8 @@
-# Create, Edit, Delete Spots
+Create, Edit, Delete Spots
 
 You can create a spot that everyone can view. Clicking on the spot takes you to another screen where you can view more details about the spot. Going to your profile page allows you to view your listings and edit or delete them as you see fit.
 
-# Create, Edit and Delete Reviews
+Create, Edit and Delete Reviews
 
 Clicking on a particular spot allows you to see all the reviews posted for that spot. If logged in and not the owner of the spot, you can leave a review, edit past reviews, or delete a review.
 
